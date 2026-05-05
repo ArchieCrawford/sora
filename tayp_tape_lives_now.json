@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "TAYP - Your Tape Lives Now",
+    "campaign": "tape_lives_now_v1",
+    "model": "sora-2",
+    "size": "720x1280",
+    "default_seconds": "4",
+    "aspect_ratio": "9:16",
+    "global_style": "cinematic sports realism with surreal highlight effects, high contrast lighting, cool shadows, warm skin tones, neon cyan accents tied to brand, vertical 9:16, viral commercial pacing",
+    "brand": {
+      "name": "TAYP",
+      "tagline": "Stop waiting to be discovered. Start getting seen.",
+      "url": "www.mytayp.com",
+      "core_message": "Your tape doesn't wait anymore. It lives."
+    },
+    "render_rules": [
+      "Maintain a single visual system: dark backgrounds, controlled cyan edge accents, premium metallic highlights, subtle haze.",
+      "Athletes should look real, modern, ages 15-19 (high school) unless overridden.",
+      "Leave clean negative space in framing for post-production text overlays. Do NOT bake the on-screen text into the video; it will be added in post.",
+      "No fake-looking UI text inside the phone screens; keep UI generic and readable.",
+      "No logos other than TAYP. No copyrighted team marks, jerseys, or school logos.",
+      "Audio cues are descriptive only; final score and VO are layered in post."
+    ]
+  },
+
+  "reference_images": {
+    "logo": {
+      "path": "assets/logo.png",
+      "fit": "contain",
+      "background": "#000000"
+    }
+  },
+
+  "post_production": {
+    "target_runtime_seconds": 30,
+    "note": "Sora-2 only accepts 4/8/12/16/20s clips. This pipeline renders 7 x 4s = 28s of footage. In the edit, add ~1s logo end-card and a 1s hook extension to land at 30s. All on-screen text, VO, and music are layered in post.",
+    "timeline": [
+      { "scene": "scene_01_hook_coach", "in": 0.0, "out": 3.0, "overlay_text": null, "vo": "Back then... if your tape didn't get seen..." },
+      { "scene": "scene_02_problem_bench", "in": 3.0, "out": 7.0, "overlay_text": null, "vo": "...you didn't get seen." },
+      { "scene": "scene_03_shift_upload", "in": 7.0, "out": 12.0, "overlay_text": "UPLOAD  →  POST  →  LIVE", "vo": "I'm not waiting anymore." },
+      { "scene": "scene_04_explosion_spirit", "in": 12.0, "out": 18.0, "overlay_text": null, "vo": "Your highlights... got a life." },
+      { "scene": "scene_05_recruiter", "in": 18.0, "out": 24.0, "overlay_text": null, "vo": "And now... they see you." },
+      { "scene": "scene_06_payoff_walkoff", "in": 24.0, "out": 28.0, "overlay_text": null, "vo": "Stop waiting to be discovered. Start getting seen." },
+      { "scene": "scene_07_logo_endcard", "in": 28.0, "out": 30.0, "overlay_text": "TAYP\nwww.mytayp.com", "vo": null }
+    ],
+    "audio_plan": {
+      "track": "slow cinematic trap build into aggressive drop",
+      "sync_points": {
+        "beat_drop": 12.0,
+        "crowd_swell": 18.0,
+        "final_hit": 28.0
+      },
+      "sfx": [
+        "locker room echo on the coach VO",
+        "phone UI click and upload swoosh at 0:11",
+        "whoosh transitions on every cut after 0:12",
+        "crowd ambience climbing from 0:18 to 0:28"
+      ]
+    }
+  },
+
+  "scenes": [
+    {
+      "id": "scene_01_hook_coach",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Vertical 9:16 cinematic commercial opening. Dim, dust-filled high school locker room, late evening. Single overhead practice light. An old-school football coach in his 60s, weathered face, gray stubble, faded team windbreaker (no visible logos), grips a black VHS tape in one hand and points it at the camera as he yells with intensity. Handheld camera, slight shake, shallow depth of field, dramatic side shadows, cool teal shadows with warm key light on the coach's face. Dust particles drift through the beam of light. Hold a quiet, ominous mood. Leave clean negative space in the upper third of the frame for post-production text. No on-screen text, no captions, no logos. Audio: low sub-bass hit on impact, faint locker-room echo. The coach's mouth is shaped to deliver the line 'Back then... if your tape didn't get seen...' but no audible dialogue is required from the model."
+    },
+    {
+      "id": "scene_02_problem_bench",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Vertical 9:16 cinematic shot. A 17-year-old high school athlete sits alone on a wooden bench inside an empty, dimly lit gymnasium at night. Plain practice gear, no team logos. Hardwood floor reflects cool blue overhead lights. He stares down at his phone screen, which shows an empty notifications inbox (generic, no readable brand UI), thumb scrolling slowly. His shoulders sag, expression flat and disappointed, jaw tight. Slow, steady camera push-in from a medium shot to a tight close-up on his face. Lonely, isolating mood. Soft ambient hum, distant gym echo, subtle slow heartbeat sound. Leave clean negative space around the athlete for post text. No on-screen text, no captions."
+    },
+    {
+      "id": "scene_03_shift_upload",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Vertical 9:16 cinematic sports shot, energy shifting upward. A high school basketball player on a clean outdoor court at golden hour finishes a controlled one-handed dunk, the ball snapping through the net. Quick cut to an over-the-shoulder close-up of his phone as his thumb taps an upload button on a clean, generic dark-mode app interface (no readable brand text, no fake logos visible) - a progress ring fills, then a checkmark pulses with a soft cyan glow. Crisp, modern, high contrast lighting, shallow depth of field, slight slow-motion on the dunk and snap to real-time on the upload. Determined, decisive mood. Audio: rim snap, a single percussive click on tap, rising synth pad. Leave clean lower-third space for post text overlay. No baked-in on-screen text."
+    },
+    {
+      "id": "scene_04_explosion_spirit",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Vertical 9:16 surreal cinematic sports shot. A smartphone lies flat on a dark reflective surface in a black void. From its glowing screen, a luminous cyan-and-white energy silhouette of an athlete bursts upward in slow motion, trailing neon particle streaks and ribbons of light. The silhouette resolves mid-air into a glowing version of a basketball player completing a powerful dunk, then dissolves back into particles. Heavy particle work, volumetric haze, lens flares, dramatic rim lighting in cyan, deep black background. High-energy sports aesthetic with a premium tech feel. Audio cue: heavy bass drop on the burst, layered whoosh, faint distant crowd. Leave clean center framing usable for post text. No on-screen text, no logos."
+    },
+    {
+      "id": "scene_05_recruiter",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Vertical 9:16 cinematic shot. A college recruiter in his 40s sits in the upper rows of a darkened stadium at night, half his face lit by the cool blue glow of a phone in his hands. Stadium floodlights bloom in the deep background, soft bokeh. Plain dark polo, no visible team or school logos. He watches a highlight reel on his phone (screen content abstract, no readable brand UI), then slowly leans forward, eyes locking in, lips parting slightly. Subtle slow motion, shallow depth of field, cinematic anamorphic feel. Quiet tension building, faint distant crowd swell. Leave clean negative space on the right side of frame for post text overlay. No on-screen text, no captions."
+    },
+    {
+      "id": "scene_06_payoff_walkoff",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Vertical 9:16 cinematic hero shot. A confident high school athlete walks slowly off a basketball court directly toward the camera in slow motion. Bright stadium lights flare behind him creating a strong silhouette and rim light, warm key on his face, cool cyan back light tying into the brand system. Plain athletic gear with no visible team logos, towel slung over one shoulder. Calm, victorious expression, slight nod. Subtle haze in the air, lens flares, premium commercial color grade. Crowd cheer faintly building then a final low bass hit on the last frame. Leave clean upper-third space for post text overlay. No baked-in on-screen text."
+    },
+    {
+      "id": "scene_07_logo_endcard",
+      "duration": 4,
+      "size": "720x1280",
+      "references": ["logo"],
+      "prompt": "Vertical 9:16 final brand end card. Use the input image as the exact TAYP logo reference - do not redesign it, do not add letters, do not alter its shapes. Start in deep black with subtle haze and faint cyan particles drifting. The TAYP logo from the reference fades in centered, slightly above middle, with premium metallic edge highlights and a soft cyan glow pulse. Slow, almost imperceptible push-in. Hold the logo dominant and clean. Leave a clear band of negative space below the logo for post-production tagline and URL text. No additional text, no captions, no extra graphics. Audio cue: final deep bass hit on logo lock, then a slow tail of crowd cheer fading out."
+    }
+  ],
+
+  "variations": {
+    "_note": "Duplicate this file and tweak the scene prompts to mass-produce the variants below. Keep scene IDs and structure identical so post-production templates stay reusable.",
+    "presets": [
+      {
+        "name": "football",
+        "swap": {
+          "scene_03_shift_upload": "Replace the basketball dunk with a high school wide receiver making a one-handed catch along the sideline at golden hour, then cut to the same upload UI shot.",
+          "scene_04_explosion_spirit": "Replace the dunking silhouette with a glowing receiver leaping for a catch.",
+          "scene_06_payoff_walkoff": "Replace the basketball court with a football field, helmet held in one hand."
+        }
+      },
+      {
+        "name": "girls_flag_football",
+        "swap": {
+          "scene_02_problem_bench": "Athlete is a 16-year-old girl in flag football gear sitting on a bleacher.",
+          "scene_03_shift_upload": "She pulls a flag on a defender during a clean play, then the upload UI shot follows.",
+          "scene_04_explosion_spirit": "Glowing silhouette is a girl sprinting and juking with flags trailing as light ribbons.",
+          "scene_06_payoff_walkoff": "Confident girl walking off a turf field at sunset, flags on her belt."
+        }
+      },
+      {
+        "name": "pov_phone",
+        "swap": {
+          "scene_01_hook_coach": "Shot is a first-person POV: hands holding a phone, scrolling past empty notifications while the coach's voice is implied off-screen.",
+          "scene_03_shift_upload": "First-person POV of recording a teammate's highlight, then tapping upload on the clean dark UI.",
+          "scene_05_recruiter": "First-person POV of receiving a notification from a recruiter on the phone, screen glowing cyan."
+        }
+      },
+      {
+        "name": "comedic_coach",
+        "swap": {
+          "scene_01_hook_coach": "Coach is exaggeratedly yelling, veins popping, waving the VHS tape wildly, slightly comedic but still cinematic. Hold the same lighting and framing."
+        }
+      }
+    ],
+    "hook_line_variants_for_vo": [
+      "Nobody watched my tape.",
+      "I sent my highlights... nothing.",
+      "Coach never replied.",
+      "I almost quit."
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Tayp - Built Different",
+    "model": "sora-2",
+    "size": "720x1280"
+  },
+  "reference_images": {
+    "logo": {
+      "path": "assets/logo.png",
+      "fit": "contain",
+      "background": "#000000"
+    }
+  },
+  "scenes": [
+    {
+      "id": "tayp_scene_01_logo_birth",
+      "duration": 4,
+      "size": "720x1280",
+      "references": ["logo"],
+      "prompt": "Create a cinematic vertical 9:16 sports-tech advertisement for Tayp using the input image as the exact logo reference. Start in total darkness. The metallic symmetrical interlocking T logo slowly fades in, floating in a black void with faint haze. Its edges catch light with premium silver reflections, subtle cyan pulses move through the structure, and the mark feels elite, controlled, precise, and system-like. Slow push-in camera move, deep bass-hum energy, high contrast lighting, minimal background, no clutter. Compose the frame so clean text can be added in post reading THIS IS NOT JUST AN APP."
+    },
+    {
+      "id": "tayp_scene_02_system_activation",
+      "duration": 4,
+      "size": "720x1280",
+      "references": ["logo"],
+      "prompt": "Using the same exact input logo reference, orbit the camera slowly around the metallic interlocking T symbol as it activates like a system booting up. Thin cyan energy lines travel through grooves in the logo, small pulses ripple across its surface, and the reflections feel sharp and premium. The logo should remain symmetrical, structured, and dominant, never cartoonish. Dark environment, subtle fog, polished tech-commercial pacing. Leave clean negative space for post text reading IT IS A SYSTEM."
+    },
+    {
+      "id": "tayp_scene_03_logo_to_motion",
+      "duration": 4,
+      "size": "720x1280",
+      "references": ["logo"],
+      "prompt": "Use the input logo as the starting form. The metallic interlocking T logo breaks apart into clean luminous lines and transforms into real-world motion. Transition into athletes moving with precision: a sprinter exploding from the blocks, a football player making a clean catch under lights, and a basketball player finishing a dunk. Keep the lighting connected to the logo world with dark backgrounds, sharp highlights, cyan edge accents, and premium controlled power. The whole sequence should feel like athletes entering the system represented by the symbol. Optional voiceover line: Built for athletes who move different."
+    },
+    {
+      "id": "tayp_scene_04_ui_system",
+      "duration": 4,
+      "size": "720x1280",
+      "references": ["logo"],
+      "prompt": "Show Tayp app UI integrated into the same logo-driven visual system in a vertical 9:16 premium ad. Dark-mode smartphone interface appears almost holographic, with the interlocking T logo geometry subtly informing the layout and transitions. Show a scrolling sports video feed, athlete profile with banner image, post upload flow, direct messages, and notifications. Keep the phone realistic, hands natural, and UI clean. Cyan accents, metallic reflections, black background, strong precision, no unreadable fake text. Compose room for post text reading POST. CONNECT. BUILD."
+    },
+    {
+      "id": "tayp_scene_05_founder_cameo",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Vertical 9:16 founder cameo for Tayp. A confident young Black founder with locs, a well-groomed beard, and clean athletic streetwear stands under overhead lights in a dark tunnel or minimal gym hallway. The lighting is controlled and premium, with clean shadows and subtle cyan highlights inspired by the brand system. Slow push-in camera, calm authority, direct eye contact. He speaks this line naturally and with conviction: The game has not changed. The system has."
+    },
+    {
+      "id": "tayp_scene_06_no_more_waiting",
+      "duration": 4,
+      "size": "720x1280",
+      "prompt": "Premium vertical sports ad for Tayp. Show athletes now in live competition and game-time moments: stadium lights, impact plays, a sprint finish, a football collision, a basketball finish through contact, and intense crowd atmosphere. Intercut these moments with app signals of momentum: notifications firing, follower counts climbing, profile sections filling out, and highlights gaining traction. Keep the pacing aggressive but controlled, with high contrast lighting and polished commercial color. Compose room for post text reading NO MORE WAITING."
+    },
+    {
+      "id": "tayp_scene_07_logo_return",
+      "duration": 4,
+      "size": "720x1280",
+      "references": ["logo"],
+      "prompt": "Final hero shot for the Tayp Built Different ad in vertical 9:16. Pull back from the chaos of athletes, UI, and motion as everything collapses cleanly back into the exact metallic interlocking T logo from the input image. The logo becomes solid again, stronger and more luminous than before, with controlled cyan edge glow, premium reflections, and subtle haze in a black environment. End on the logo as a dominant symbol of system, structure, and identity. Leave clean space for post text reading TAYP and the tagline Post your game. Build your name."
+    }
+  ]
+}

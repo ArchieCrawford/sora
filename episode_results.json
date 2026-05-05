@@ -1,0 +1,110 @@
+{
+  "episodeTitle": "API Over UI",
+  "results": [
+    {
+      "sceneId": "scene_1_greeting",
+      "jobId": "video_6931bf66ca908190a3c9104be16358690eaf33b5766a0e3f",
+      "initialResponse": {
+        "id": "video_6931bf66ca908190a3c9104be16358690eaf33b5766a0e3f",
+        "object": "video",
+        "created_at": 1764867942,
+        "status": "queued",
+        "completed_at": null,
+        "error": null,
+        "expires_at": null,
+        "model": "sora-2",
+        "progress": 0,
+        "prompt": "Ultra-realistic cinematic video, 12–15 seconds, 16:9. Use the input image as the real location: a two-story suburban house with light beige siding and bright white trim, four white-framed windows across the top floor, two single garage doors on the left, a recessed front entry on the right, landscaped rock beds with yellow-green and burgundy shrubs, a long gray station wagon in the driveway closer to the house, and a red Tesla SUV near the street. The sky is overcast and the neighborhood is calm with similar homes and tall trees in the background. In the driveway stands the son: a tall, athletic younger Black man in his late 20s with long locs and a well-groomed beard, wearing modern casual streetwear (fitted joggers or jeans, clean sneakers, and a simple solid-color t-shirt or hoodie). He is relaxed, casually looking at his phone, occasionally glancing toward the house. The father opens the front door and walks down the path. He is an older Black man in his late 50s to early 60s, bald with glasses, a full dark beard, friendly eyes, a warm fatherly smile, a visible gold chain, and the option of a gold tooth when he smiles. He wears a dark casual t-shirt and simple pants. The camera is slightly handheld, following the father as he walks toward his son in the driveway. As he gets close, he raises his hand in greeting and naturally says, “Hey Arch.” The son looks up from his phone, smiles back, and replies, “Hey.” They stop near the middle of the driveway, facing each other casually. The father, still smiling and curious, asks, “So how are you making your videos look so good now?” Focus on natural body language, eye contact, and realistic details of the house, driveway, and cars. Keep both faces realistic, expressive, and consistent throughout the shot.",
+        "remixed_from_video_id": null,
+        "seconds": "12",
+        "size": "1280x720"
+      },
+      "finalResponse": {
+        "id": "video_6931bf66ca908190a3c9104be16358690eaf33b5766a0e3f",
+        "object": "video",
+        "created_at": 1764867942,
+        "status": "completed",
+        "completed_at": 1764868120,
+        "error": null,
+        "expires_at": 1764871720,
+        "model": "sora-2",
+        "progress": 100,
+        "prompt": "Ultra-realistic cinematic video, 12–15 seconds, 16:9. Use the input image as the real location: a two-story suburban house with light beige siding and bright white trim, four white-framed windows across the top floor, two single garage doors on the left, a recessed front entry on the right, landscaped rock beds with yellow-green and burgundy shrubs, a long gray station wagon in the driveway closer to the house, and a red Tesla SUV near the street. The sky is overcast and the neighborhood is calm with similar homes and tall trees in the background. In the driveway stands the son: a tall, athletic younger Black man in his late 20s with long locs and a well-groomed beard, wearing modern casual streetwear (fitted joggers or jeans, clean sneakers, and a simple solid-color t-shirt or hoodie). He is relaxed, casually looking at his phone, occasionally glancing toward the house. The father opens the front door and walks down the path. He is an older Black man in his late 50s to early 60s, bald with glasses, a full dark beard, friendly eyes, a warm fatherly smile, a visible gold chain, and the option of a gold tooth when he smiles. He wears a dark casual t-shirt and simple pants. The camera is slightly handheld, following the father as he walks toward his son in the driveway. As he gets close, he raises his hand in greeting and naturally says, “Hey Arch.” The son looks up from his phone, smiles back, and replies, “Hey.” They stop near the middle of the driveway, facing each other casually. The father, still smiling and curious, asks, “So how are you making your videos look so good now?” Focus on natural body language, eye contact, and realistic details of the house, driveway, and cars. Keep both faces realistic, expressive, and consistent throughout the shot.",
+        "remixed_from_video_id": null,
+        "seconds": "12",
+        "size": "1280x720"
+      },
+      "videoPath": "C:\\Users\\AceGr\\Sora2\\outputs\\generateEpisode\\scene_1_greeting.mp4"
+    },
+    {
+      "sceneId": "scene_2_explanation",
+      "jobId": "video_6931c021c244819190f61b68fa2e5d36007b0e97952a5717",
+      "initialResponse": {
+        "id": "video_6931c021c244819190f61b68fa2e5d36007b0e97952a5717",
+        "object": "video",
+        "created_at": 1764868129,
+        "status": "queued",
+        "completed_at": null,
+        "error": null,
+        "expires_at": null,
+        "model": "sora-2",
+        "progress": 0,
+        "prompt": "Ultra-realistic cinematic video, 12–15 seconds, 16:9. Same real house and driveway as the previous clip: a light beige two-story house with white trim, two single garage doors on the left, a recessed front door on the right, landscaped rocks and shrubs, the gray station wagon and red Tesla SUV in the driveway, overcast sky, calm suburban neighborhood with tall trees. Show the same father and son from the previous scene. The son is the tall athletic younger Black man with long locs and a well-groomed beard, in modern casual streetwear. The father is the older bald Black man with glasses, full beard, and gold chain, with a warm, proud expression. They stand near the center of the driveway, angled slightly toward each other. The son is explaining and gesturing with his hands while holding a smartphone or small tablet, as if showing his dad how he makes his videos. He speaks in a natural, casual way, explaining that using the Sora API gives him more control than the basic app: he mentions being able to script scenes, keep their faces consistent, reuse the same house location, and keep the camera style the same across episodes. The father listens closely, eyebrows raised, nodding slowly as he starts to understand, looking impressed and proud of his son. Sometimes he glances down at the phone or tablet and then back up at his son’s face. The camera slowly pushes in from a wider two-shot to a medium shot, waist-up, keeping the real house facade and driveway softly blurred in the background. Focus on the emotion between them, their facial expressions, and subtle, realistic movements. The overall vibe is warm, grounded, and documentary-like, capturing a real moment between father and son in front of their home.",
+        "remixed_from_video_id": null,
+        "seconds": "12",
+        "size": "1280x720"
+      },
+      "finalResponse": {
+        "id": "video_6931c021c244819190f61b68fa2e5d36007b0e97952a5717",
+        "object": "video",
+        "created_at": 1764868129,
+        "status": "completed",
+        "completed_at": 1764868299,
+        "error": null,
+        "expires_at": 1764871899,
+        "model": "sora-2",
+        "progress": 100,
+        "prompt": "Ultra-realistic cinematic video, 12–15 seconds, 16:9. Same real house and driveway as the previous clip: a light beige two-story house with white trim, two single garage doors on the left, a recessed front door on the right, landscaped rocks and shrubs, the gray station wagon and red Tesla SUV in the driveway, overcast sky, calm suburban neighborhood with tall trees. Show the same father and son from the previous scene. The son is the tall athletic younger Black man with long locs and a well-groomed beard, in modern casual streetwear. The father is the older bald Black man with glasses, full beard, and gold chain, with a warm, proud expression. They stand near the center of the driveway, angled slightly toward each other. The son is explaining and gesturing with his hands while holding a smartphone or small tablet, as if showing his dad how he makes his videos. He speaks in a natural, casual way, explaining that using the Sora API gives him more control than the basic app: he mentions being able to script scenes, keep their faces consistent, reuse the same house location, and keep the camera style the same across episodes. The father listens closely, eyebrows raised, nodding slowly as he starts to understand, looking impressed and proud of his son. Sometimes he glances down at the phone or tablet and then back up at his son’s face. The camera slowly pushes in from a wider two-shot to a medium shot, waist-up, keeping the real house facade and driveway softly blurred in the background. Focus on the emotion between them, their facial expressions, and subtle, realistic movements. The overall vibe is warm, grounded, and documentary-like, capturing a real moment between father and son in front of their home.",
+        "remixed_from_video_id": null,
+        "seconds": "12",
+        "size": "1280x720"
+      },
+      "videoPath": "C:\\Users\\AceGr\\Sora2\\outputs\\generateEpisode\\scene_2_explanation.mp4"
+    },
+    {
+      "sceneId": "scene_3_double_suit_and_launch",
+      "jobId": "video_6931c0d0dc2081908667cc778fde4c520370b3aa0a4e930d",
+      "initialResponse": {
+        "id": "video_6931c0d0dc2081908667cc778fde4c520370b3aa0a4e930d",
+        "object": "video",
+        "created_at": 1764868304,
+        "status": "queued",
+        "completed_at": null,
+        "error": null,
+        "expires_at": null,
+        "model": "sora-2",
+        "progress": 0,
+        "prompt": "Ultra-realistic superhero transformation video, 12–15 seconds, 16:9. Same real driveway and house as the previous clips: the light beige two-story suburban house with bright white trim, four windows across the top floor, two single garage doors on the left, a recessed front entry on the right, landscaped rock beds, the gray station wagon parked near the house, and the red Tesla SUV near the street under an overcast sky. Show the same father and son from the earlier scenes. They stand side by side in the middle of the driveway, facing the camera at a slight angle. The son gives his dad a playful, confident grin and says something like, “Let me show you what I really mean.” The son activates his suit. Sleek purple-and-silver nanotech armor begins forming over his body, starting at his chest where a glowing purple bird logo appears. Smooth metallic armor plates grow across his shoulders, arms, and legs, with subtle streams of purple energy running through the seams. A futuristic angular helmet forms and closes around his head, leaving a stylized visor. The lighting, reflections, and shadows from the armor match the real driveway, cars, and house. The father reacts with real surprise and delight, laughing and saying something like, “You didn’t tell me we were doing all that!” Then he activates his own suit. His armor forms in a slightly heavier, more mechanical way: dark metallic gray and deep red panels lock into place, with a glowing red chest emblem, bulkier shoulders, and an old-school Iron Man-inspired vibe adapted to his body. His helmet closes last with a satisfying mechanical feel. Once both suits are fully formed, the camera lowers to a more heroic angle. The son powers up first, purple energy gathering around his boots as he lifts a few feet off the driveway, hovering above the concrete. A moment later, the father lifts off too, with red-tinted thrusters lighting up the driveway and reflecting on the garage doors and cars. The camera orbits them briefly as they hover together, then pulls back and tilts up as they both blast higher above the roofline of the house, leaving bright purple and red energy trails cutting into the overcast sky. End on a wide shot of the house and neighborhood below as the two armored figures rocket upward into the clouds.",
+        "remixed_from_video_id": null,
+        "seconds": "12",
+        "size": "1280x720"
+      },
+      "finalResponse": {
+        "id": "video_6931c0d0dc2081908667cc778fde4c520370b3aa0a4e930d",
+        "object": "video",
+        "created_at": 1764868304,
+        "status": "completed",
+        "completed_at": 1764868515,
+        "error": null,
+        "expires_at": 1764872115,
+        "model": "sora-2",
+        "progress": 100,
+        "prompt": "Ultra-realistic superhero transformation video, 12–15 seconds, 16:9. Same real driveway and house as the previous clips: the light beige two-story suburban house with bright white trim, four windows across the top floor, two single garage doors on the left, a recessed front entry on the right, landscaped rock beds, the gray station wagon parked near the house, and the red Tesla SUV near the street under an overcast sky. Show the same father and son from the earlier scenes. They stand side by side in the middle of the driveway, facing the camera at a slight angle. The son gives his dad a playful, confident grin and says something like, “Let me show you what I really mean.” The son activates his suit. Sleek purple-and-silver nanotech armor begins forming over his body, starting at his chest where a glowing purple bird logo appears. Smooth metallic armor plates grow across his shoulders, arms, and legs, with subtle streams of purple energy running through the seams. A futuristic angular helmet forms and closes around his head, leaving a stylized visor. The lighting, reflections, and shadows from the armor match the real driveway, cars, and house. The father reacts with real surprise and delight, laughing and saying something like, “You didn’t tell me we were doing all that!” Then he activates his own suit. His armor forms in a slightly heavier, more mechanical way: dark metallic gray and deep red panels lock into place, with a glowing red chest emblem, bulkier shoulders, and an old-school Iron Man-inspired vibe adapted to his body. His helmet closes last with a satisfying mechanical feel. Once both suits are fully formed, the camera lowers to a more heroic angle. The son powers up first, purple energy gathering around his boots as he lifts a few feet off the driveway, hovering above the concrete. A moment later, the father lifts off too, with red-tinted thrusters lighting up the driveway and reflecting on the garage doors and cars. The camera orbits them briefly as they hover together, then pulls back and tilts up as they both blast higher above the roofline of the house, leaving bright purple and red energy trails cutting into the overcast sky. End on a wide shot of the house and neighborhood below as the two armored figures rocket upward into the clouds.",
+        "remixed_from_video_id": null,
+        "seconds": "12",
+        "size": "1280x720"
+      },
+      "videoPath": "C:\\Users\\AceGr\\Sora2\\outputs\\generateEpisode\\scene_3_double_suit_and_launch.mp4"
+    }
+  ]
+}

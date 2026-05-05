@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "title": "Bloodline of Speed",
+    "season": 3,
+    "style": "cinematic superhero series, realistic visuals, dramatic lighting, anime-level energy with grounded camera work",
+    "default_seconds": "8",
+    "size": "1280x720",
+    "model": "sora-2"
+  },
+  "characters": {
+    "big_arch": {
+      "short_name": "Big Arch",
+      "description": "tall athletic Black man in a sleek purple speed suit with a glowing electric bird logo on his chest, deep purple energy aura, short beard, twisted fade haircut",
+      "powers": "super speed, Titan Mode hulk-like strength where his muscles expand and veins glow purple",
+      "outfit": "same sleek purple speed suit in every scene, consistent design across the whole series"
+    },
+    "phantom_pulse": {
+      "short_name": "Phantom Pulse",
+      "description": "mysterious villain in a matte-black suit with a glowing red broken bird logo, masked face, red glowing eyes, red light trails when moving",
+      "powers": "siphons Big Arch’s purple speed energy, creates red holographic clones",
+      "outfit": "same matte-black suit, red logo, and mask in all appearances"
+    },
+    "iron_tempest": {
+      "short_name": "Iron Tempest",
+      "description": "tall imposing older man resembling Big Arch’s father, wearing black-and-silver armored combat suit with a crowned bird skull emblem on his chest, tattered cloak that moves like storm clouds, molten gold eyes when using power",
+      "powers": "controls time-lag speed, can slow or freeze moments, summons echo-versions of Big Arch from alternate timelines, wields a gauntlet made of shifting clockwork rings and glowing runes",
+      "outfit": "consistent black-and-silver armor with cloak and gauntlet in every scene"
+    },
+    "cosmic_aviary": {
+      "short_name": "Cosmic Aviary",
+      "description": "vast cosmic bird made of stars and galaxies, wings spanning across constellations, body formed from purple, gold, and red nebulae",
+      "powers": "cosmic entity observing and manipulating speed-based beings as experiments",
+      "outfit": "appears as a celestial bird silhouette with shimmering starfields inside"
+    }
+  },
+  "locations": {
+    "sahara_desert_night": {
+      "description": "Sahara desert at night, endless dunes under a star-filled sky, faint city glow of Cairo at the horizon, wind carrying sand across the ground"
+    },
+    "cairo_city_glitched": {
+      "description": "Cairo city partially broken in time, mix of ancient and futuristic buildings layered on top of each other, neon signs, traffic, temples, and markets overlapping, some objects frozen mid-motion"
+    },
+    "museum_hall": {
+      "description": "grand Cairo museum hall filled with glass cases, ancient artifacts, statues and columns, warm interior lighting, reflections on polished floors"
+    },
+    "time_tunnel": {
+      "description": "surreal tunnel made of swirling memories and timelines, scenes from past, present, and possible futures curving along the walls like holographic panels"
+    },
+    "time_ring_arena": {
+      "description": "ring-shaped arena of pure time floating over the Sahara, built from rotating stone fragments, clock hands, and streams of glowing sand suspended in midair"
+    }
+  },
+  "scenes": [
+    {
+      "id": "part_21",
+      "title": "Messenger of the Void",
+      "location": "sahara_desert_night",
+      "beats": "After defeating Phantom Pulse, Big Arch faces a new looming presence in the cracked sky.",
+      "shots": [
+        {
+          "id": "part_21_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch", "iron_tempest"],
+          "camera": "low wide shot behind Big Arch, looking up at the cracked sky over the desert",
+          "action": "Big Arch stands in Titan Mode in the middle of the Sahara desert at night, purple Titan aura pulsing across the dunes. Above him, the sky is split open by red and gold lightning. A massive cloaked silhouette appears in the crack, with a faint crowned bird skull emblem glowing on its chest. Time slows slightly, sand grains hanging in the air around Big Arch.",
+          "audio": "deep ominous rumble, distant echoing voice saying in a powerful tone: 'You are not ready yet… son.'"
+        }
+      ]
+    },
+    {
+      "id": "part_22",
+      "title": "Broken Hourglass",
+      "location": "sahara_desert_night",
+      "beats": "The sky-hourglass shatters, revealing glimpses of ruined futures.",
+      "shots": [
+        {
+          "id": "part_22_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch"],
+          "camera": "dynamic aerial shot circling Big Arch as he leaps toward floating hourglass shards above the desert",
+          "action": "A gigantic glowing hourglass hovers over the desert, cracked and leaking streams of golden sand into the night sky. Big Arch in Titan Mode launches himself upward, punching one shard. When it shatters, a vision bursts out showing a ruined future city covered in purple storms and his own emblem carved into broken skyscrapers. Multiple alternate versions of Big Arch flicker faintly in the shard fragments around him.",
+          "audio": "dramatic orchestral hit as the shard shatters, followed by distorted echoes of crowds screaming, then fading back into desert wind"
+        }
+      ]
+    },
+    {
+      "id": "part_23",
+      "title": "Echo Fighters",
+      "location": "cairo_city_glitched",
+      "beats": "Big Arch fights alternate versions of himself in a time-broken Cairo.",
+      "shots": [
+        {
+          "id": "part_23_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch"],
+          "camera": "handheld-feeling tracking shot following Big Arch through a narrow Cairo alley that keeps glitching between eras",
+          "action": "Big Arch runs through a Cairo alley that flickers between ancient stone walls and modern neon graffiti. Suddenly he is slammed into the wall by another version of himself in a cracked, darker purple suit. Two more echo-versions of Big Arch appear behind the attacker. They all move at super speed, trading blows that send purple shockwaves through the glitched alley as the environment changes era with every impact.",
+          "audio": "intense percussive soundtrack, heavy breathing, brief taunting lines from each echo version of Big Arch overlapping"
+        }
+      ]
+    },
+    {
+      "id": "part_24",
+      "title": "Father’s Shadow",
+      "location": "museum_hall",
+      "beats": "Big Arch meets Iron Tempest face-to-face in a museum full of history.",
+      "shots": [
+        {
+          "id": "part_24_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch", "iron_tempest"],
+          "camera": "slow dolly-in medium shot on Big Arch reflected in a glass case, Iron Tempest standing behind him in the reflection",
+          "action": "Inside a grand Cairo museum, time slows to a heavy crawl. Dust motes and fabric folds hang mid-motion. Big Arch stands between towering statues and glass cases of ancient artifacts. In the glass reflection, Iron Tempest appears behind him, fully revealed as an older, scarred version of his father in black-and-silver armor with the crowned bird skull emblem. The two lock eyes silently, tension thick as history literally surrounds them.",
+          "audio": "quiet echoing footsteps, faint ticking like a giant clock, then Iron Tempest’s calm voice saying: 'I have already seen how this ends.'"
+        }
+      ]
+    },
+    {
+      "id": "part_25",
+      "title": "Training Against Tomorrow",
+      "location": "sahara_desert_night",
+      "beats": "Big Arch trains to control his Titan power and micro-movements of speed.",
+      "shots": [
+        {
+          "id": "part_25_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch"],
+          "camera": "montage-style sequence of fast cuts, wide and close shots alternating around the desert",
+          "action": "Under the stars, Big Arch repeatedly sprints across the dunes, stopping on a dime so hard that sand forms frozen waves around his feet. Titan Mode flickers between full power and controlled half-power. In another shot, he moves so fast that the world turns grayscale while he stays in vivid purple. He practices punching without cracking the ground, purple energy forming precise geometric patterns around his fists instead of wild explosions.",
+          "audio": "intense training music with rising tempo, heavy breaths and grunts, sand shifting and small controlled shockwaves with each move"
+        }
+      ]
+    },
+    {
+      "id": "part_26",
+      "title": "Timeline Heist",
+      "location": "time_tunnel",
+      "beats": "Big Arch enters a time tunnel to steal back stolen moments.",
+      "shots": [
+        {
+          "id": "part_26_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch"],
+          "camera": "wide shot inside the time tunnel, tracking alongside Big Arch as he runs on invisible paths",
+          "action": "Big Arch sprints through a glowing time tunnel where scenes from his past and possible futures play on curved walls like holographic screens. As he runs, he reaches out and grabs a glowing moment—a child he once saved—and pulls it free from the tunnel, tossing it behind him where it dissolves into pure light. Multiple echo images of himself at different ages run parallel on distant paths, all converging toward a swirling golden core ahead.",
+          "audio": "whooshing temporal sounds, distant echoes of past voices and crowds, a hopeful rising melody as he rescues the stolen moment"
+        }
+      ]
+    },
+    {
+      "id": "part_27",
+      "title": "Battle in the Time Tunnel",
+      "location": "time_tunnel",
+      "beats": "Iron Tempest intercepts Big Arch inside the time tunnel.",
+      "shots": [
+        {
+          "id": "part_27_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch", "iron_tempest"],
+          "camera": "dynamic rotating shot as if orbiting around both fighters suspended in zero gravity",
+          "action": "Inside the swirling time tunnel, Big Arch and Iron Tempest run and fight across invisible spiral paths, exchanging blows in zero gravity. Every punch they throw sends ripples through the holographic memories around them, distorting scenes of Big Arch’s life and future battles. One heavy Titan punch knocks Iron Tempest through a wall of memory, briefly revealing a ruined future battlefield where an older Big Arch lies motionless.",
+          "audio": "distorted echoes of clocks and impacts, both characters shouting brief lines over the roaring tunnel, each hit accompanied by glitchy time sound effects"
+        }
+      ]
+    },
+    {
+      "id": "part_28",
+      "title": "City Out of Time",
+      "location": "cairo_city_glitched",
+      "beats": "Cairo is broken across eras as Big Arch and Iron Tempest fight through layered timelines.",
+      "shots": [
+        {
+          "id": "part_28_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch", "iron_tempest"],
+          "camera": "wide sweeping shot across Cairo as entire blocks flicker between past, present, and future while the two speedsters crash through them",
+          "action": "Cairo appears in three eras at once: ancient stone streets, present-day traffic, and futuristic neon towers all overlapping. Big Arch in Titan Mode tackles Iron Tempest, and they both smash through layered buildings that change era mid-impact. With each collision, parts of the city briefly snap into a different timeline before snapping back, creating surreal overlapping architecture around their high-speed brawl.",
+          "audio": "chaotic mix of city sounds from different times, smashing stone and glass, roaring wind, and clashing impacts as they collide"
+        }
+      ]
+    },
+    {
+      "id": "part_29",
+      "title": "Chain of Choices",
+      "location": "time_ring_arena",
+      "beats": "Iron Tempest shows Big Arch branching futures and offers a harsh deal.",
+      "shots": [
+        {
+          "id": "part_29_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch", "iron_tempest"],
+          "camera": "slow circling close-up shot around Big Arch and Iron Tempest standing at the center of a suspended ring of frozen moments",
+          "action": "Big Arch and Iron Tempest stand in a floating ring of frozen moments, each fragment around them showing a different future version of Big Arch as hero, tyrant, or martyr. Iron Tempest calmly offers a deal, extending his gauntleted hand. Big Arch’s purple aura flares as he instead reaches out and touches the gauntlet with Titan energy, briefly syncing their timelines, causing some dark futures to flicker and soften into more hopeful possibilities.",
+          "audio": "low emotional score, Iron Tempest’s calm yet strained voice, Big Arch speaking with determination, followed by a resonant hum when their energies connect"
+        }
+      ]
+    },
+    {
+      "id": "part_30",
+      "title": "Break the Loop",
+      "location": "time_ring_arena",
+      "beats": "Final clash of the season and reveal of the cosmic entity.",
+      "shots": [
+        {
+          "id": "part_30_shot_01",
+          "seconds": "8",
+          "focus_characters": ["big_arch", "iron_tempest", "cosmic_aviary"],
+          "camera": "epic wide shot of the ring-shaped time arena floating over the Sahara with Earth’s curve barely visible, then pushing in toward Big Arch’s determined face",
+          "action": "Big Arch in full Titan Mode runs along the spinning ring of time above the Sahara, his purple aura blazing like a small star. Iron Tempest counters from the opposite direction, slowing time in front of him so every step leaves golden afterimages. Their final collision shatters the ring into streams of sand and clocks that rain down on the desert, resetting the broken city below. As Iron Tempest falls, armor cracked, a colossal cosmic bird made of purple, gold, and red galaxies spreads its wings across the sky, watching them like a scientist observing test subjects.",
+          "audio": "massive cinematic score, explosive sound as the ring shatters, then a haunting cosmic choir as the celestial bird appears, ending on Big Arch’s heavy breathing"
+        }
+      ]
+    }
+  ]
+}

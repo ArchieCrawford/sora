@@ -1,0 +1,24 @@
+# Netlify build + routing for the Sora Studio web UI.
+# Static site lives in /public, API runs as a single serverless function.
+
+[build]
+  publish  = "public"
+  command  = "echo 'no build step'"
+  functions = "netlify/functions"
+
+[functions]
+  # Bundle node_modules so the openai SDK is included
+  node_bundler = "esbuild"
+  external_node_modules = ["openai"]
+
+# Map every /api/* request to the single Express-backed function
+[[redirects]]
+  from   = "/api/*"
+  to     = "/.netlify/functions/api/:splat"
+  status = 200
+
+# SPA-style fallback so direct hits to / load the app
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200

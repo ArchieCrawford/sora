@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "series_title": "Five Minutes to Lockdown",
+    "season": 1,
+    "episode": 1,
+    "model": "sora-2",
+    "size": "1280x720",
+    "default_seconds": "8",
+    "global_style": "cinematic crime comedy, grounded realism, handheld tension, natural lighting, sharp pacing",
+    "render_rules": [
+      "Maintain character appearance, wardrobe, and voice consistency across all scenes.",
+      "Time of day progresses naturally from late afternoon to sunset.",
+      "Comedy comes from character contrast, not slapstick.",
+      "Suspense escalates every scene.",
+      "No superhuman abilities or impossible stunts."
+    ]
+  },
+
+  "continuity": {
+    "timeline": {
+      "day_night": "late_afternoon_to_sunset",
+      "weather": "clear, warm light",
+      "lighting_notes": "natural sunlight early, warmer tones as tension rises, flashing police lights later"
+    },
+    "audio_language": {
+      "music": "subtle ticking tension score that escalates into percussive chase rhythm",
+      "sfx_rules": [
+        "Bank interior: muffled room tone, footsteps, paper rustle",
+        "Alarm/sirens: distant at first, overwhelming later",
+        "Car chase: engine whine, tire screech, wind rush"
+      ]
+    }
+  },
+
+  "characters": {
+    "archie": {
+      "short_name": "Archie",
+      "identity_lock": {
+        "appearance": "African American man, athletic build, shoulder-length locs, calm focused eyes",
+        "always": [
+          "same facial structure",
+          "same loc length and texture",
+          "same relaxed but alert posture"
+        ]
+      },
+      "wardrobe_lock": {
+        "default_outfit_id": "archie_heist_outfit",
+        "outfits": {
+          "archie_heist_outfit": "dark fitted jacket, plain shirt, dark jeans, clean sneakers"
+        }
+      },
+      "voice_profile": {
+        "persona": "calm, dry humor, reassuring under pressure",
+        "cadence": "measured, low, never rushed"
+      }
+    },
+
+    "crystal": {
+      "short_name": "Crystal",
+      "identity_lock": {
+        "appearance": "African American petite woman, expressive eyes, anxious body language",
+        "always": [
+          "nervous gestures",
+          "wide eyes",
+          "quick head movements"
+        ]
+      },
+      "wardrobe_lock": {
+        "default_outfit_id": "crystal_heist_outfit",
+        "outfits": {
+          "crystal_heist_outfit": "casual hoodie, fitted pants, sneakers, crossbody bag"
+        }
+      },
+      "voice_profile": {
+        "persona": "worried, high-energy, squeaky voice",
+        "cadence": "fast, overlapping thoughts, panic-prone"
+      }
+    }
+  },
+
+  "locations": {
+    "parked_car": {
+      "description": "sedan parked across from a modern city bank, afternoon sunlight through windshield"
+    },
+    "bank_lobby": {
+      "description": "modern bank interior, quiet, neutral colors, security desk, teller counters"
+    },
+    "city_streets": {
+      "description": "busy city streets transitioning into open roads, traffic, intersections, sunset glow"
+    }
+  },
+
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "title": "The Parked Car",
+      "time_of_day": "late_afternoon",
+      "location_id": "parked_car",
+      "shots": [
+        {
+          "shot_id": "s01_sh01",
+          "seconds": "8",
+          "focus_characters": ["crystal", "archie"],
+          "camera": "tight handheld close-up on Crystal in passenger seat, shallow depth of field",
+          "action": "Crystal grips a duffel bag tightly, breathing fast. Archie sits calmly in the driver’s seat checking his watch.",
+          "dialogue": [
+            { "character": "crystal", "line": "Archie… tell me why the door was unlocked when we pulled up." },
+            { "character": "archie", "line": "Because it’s a bank. They want customers." }
+          ]
+        },
+        {
+          "shot_id": "s01_sh02",
+          "seconds": "6",
+          "focus_characters": ["crystal"],
+          "camera": "close-up on Crystal as panic sets in",
+          "action": "Crystal stares forward in horror as Archie opens the car door.",
+          "dialogue": [
+            { "character": "crystal", "line": "Criminal customers??" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "scene_id": "scene_02",
+      "title": "Entering the Bank",
+      "time_of_day": "late_afternoon",
+      "location_id": "bank_lobby",
+      "shots": [
+        {
+          "shot_id": "s02_sh01",
+          "seconds": "8",
+          "focus_characters": ["archie", "crystal"],
+          "camera": "slow forward tracking shot through automatic doors",
+          "action": "Automatic doors slide open. The bank is quiet. Too quiet. Crystal whispers loudly while Archie walks calmly.",
+          "dialogue": [
+            { "character": "crystal", "line": "Why is it so quiet? Quiet means something bad—" },
+            { "character": "archie", "line": "Inside voice." }
+          ]
+        }
+      ]
+    },
+
+    {
+      "scene_id": "scene_03",
+      "title": "The Note",
+      "location_id": "bank_lobby",
+      "shots": [
+        {
+          "shot_id": "s03_sh01",
+          "seconds": "8",
+          "focus_characters": ["crystal", "archie"],
+          "camera": "over-the-shoulder shot from teller POV",
+          "action": "Crystal slides a folded note to the teller, hands shaking. Archie stands steady beside her.",
+          "dialogue": [
+            { "character": "crystal", "line": "Nobody wants anyone hurt, this is just—" },
+            { "character": "archie", "line": "We’re on a schedule." }
+          ]
+        }
+      ]
+    },
+
+    {
+      "scene_id": "scene_04",
+      "title": "Countdown",
+      "location_id": "bank_lobby",
+      "shots": [
+        {
+          "shot_id": "s04_sh01",
+          "seconds": "8",
+          "focus_characters": ["crystal"],
+          "camera": "cutaway close-up of wall clock ticking",
+          "action": "Crystal notices the clock counting down.",
+          "dialogue": [
+            { "character": "crystal", "line": "WHY IS THERE A COUNTDOWN CLOCK??" }
+          ]
+        }
+      ]
+    },
+
+    {
+      "scene_id": "scene_05",
+      "title": "The Alarm",
+      "location_id": "bank_lobby",
+      "shots": [
+        {
+          "shot_id": "s05_sh01",
+          "seconds": "8",
+          "focus_characters": ["archie", "crystal"],
+          "camera": "tight two-shot as distant sirens creep in",
+          "action": "A silent alarm flickers red. Sirens faintly echo outside.",
+          "dialogue": [
+            { "character": "archie", "line": "Time to go." },
+            { "character": "crystal", "line": "I KNEW IT." }
+          ]
+        }
+      ]
+    },
+
+    {
+      "scene_id": "scene_06",
+      "title": "The Chase",
+      "time_of_day": "sunset",
+      "location_id": "city_streets",
+      "shots": [
+        {
+          "shot_id": "s06_sh01",
+          "seconds": "10",
+          "focus_characters": ["archie", "crystal"],
+          "camera": "mounted hood cam mixed with handheld interior shots",
+          "action": "The car speeds through traffic. Police lights flash behind them. Crystal panics as Archie drives with surgical focus.",
+          "dialogue": [
+            { "character": "crystal", "line": "I DON’T LIKE SPEED." },
+            { "character": "archie", "line": "You’re alive right now." }
+          ]
+        }
+      ]
+    },
+
+    {
+      "scene_id": "scene_07",
+      "title": "Cliffhanger",
+      "location_id": "city_streets",
+      "shots": [
+        {
+          "shot_id": "s07_sh01",
+          "seconds": "8",
+          "focus_characters": ["archie", "crystal"],
+          "camera": "slow-motion interior close-up as car skids",
+          "action": "The car fishtails toward an intersection. Sirens scream. Archie grips the wheel.",
+          "dialogue": [
+            { "character": "archie", "line": "Crystal. Trust me." }
+          ]
+        }
+      ]
+    }
+  ]
+}

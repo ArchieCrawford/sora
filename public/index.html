@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sora Studio</title>
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="/logo.png" onerror="this.style.display='none'" alt="" />
+        <h1>Sora Studio</h1>
+      </div>
+      <div class="status" id="health">checking…</div>
+    </header>
+
+    <main class="grid">
+      <section class="panel composer">
+        <h2>New video</h2>
+        <form id="create-form">
+          <label>Prompt
+            <textarea name="prompt" rows="6" required
+              placeholder="Wide shot of a child flying a red kite in a grassy park, golden hour sunlight, camera slowly pans upward."></textarea>
+          </label>
+
+          <div class="row">
+            <label>Model
+              <select name="model" id="model">
+                <option value="sora-2">sora-2 (fast)</option>
+                <option value="sora-2-pro">sora-2-pro (high quality, supports 1080p)</option>
+              </select>
+            </label>
+
+            <label>Size
+              <select name="size" id="size">
+                <option value="720x1280">720x1280 (vertical 9:16)</option>
+                <option value="1280x720">1280x720 (landscape 16:9)</option>
+                <option value="1024x1792" data-pro="1">1024x1792 (pro)</option>
+                <option value="1792x1024" data-pro="1">1792x1024 (pro)</option>
+                <option value="1080x1920" data-pro="1">1080x1920 (pro 1080p)</option>
+                <option value="1920x1080" data-pro="1">1920x1080 (pro 1080p)</option>
+              </select>
+            </label>
+
+            <label>Seconds
+              <select name="seconds">
+                <option>4</option>
+                <option selected>8</option>
+                <option>12</option>
+                <option>16</option>
+                <option>20</option>
+              </select>
+            </label>
+          </div>
+
+          <details>
+            <summary>Image reference (optional first frame)</summary>
+            <p class="hint">JPEG/PNG/WEBP. Should match the chosen size. Faces of humans are rejected by the API.</p>
+            <input type="file" name="input_reference" accept="image/png,image/jpeg,image/webp" />
+          </details>
+
+          <details>
+            <summary>Characters (optional, up to 2 IDs)</summary>
+            <p class="hint">Paste <code>char_…</code> IDs created with the uploader below. Mention the character name verbatim in the prompt.</p>
+            <input type="text" name="characters_csv" placeholder="char_abc123, char_def456" />
+          </details>
+
+          <button type="submit" id="submit-btn">Generate</button>
+          <div id="create-error" class="error" hidden></div>
+        </form>
+
+        <hr />
+
+        <details>
+          <summary>Upload a character (non-human)</summary>
+          <form id="character-form">
+            <label>Name
+              <input type="text" name="name" required placeholder="Mossy" />
+            </label>
+            <label>Source MP4 (2-4s, matches output aspect)
+              <input type="file" name="video" accept="video/mp4" required />
+            </label>
+            <button type="submit">Create character</button>
+            <div id="character-result" class="result"></div>
+          </form>
+        </details>
+      </section>
+
+      <section class="panel library">
+        <div class="library-head">
+          <h2>Library</h2>
+          <button id="refresh-btn" type="button">Refresh</button>
+        </div>
+        <div id="jobs"></div>
+      </section>
+    </main>
+
+    <template id="job-card-template">
+      <article class="job">
+        <div class="job-media">
+          <video controls preload="metadata"></video>
+          <img class="thumb" alt="" hidden />
+        </div>
+        <div class="job-body">
+          <div class="job-row">
+            <span class="badge status"></span>
+            <span class="badge kind"></span>
+            <span class="badge size"></span>
+            <span class="badge seconds"></span>
+            <span class="badge model"></span>
+          </div>
+          <div class="progress" hidden><div class="bar"></div><span class="pct"></span></div>
+          <p class="prompt"></p>
+          <p class="error" hidden></p>
+          <code class="job-id"></code>
+          <div class="actions">
+            <a class="btn download-mp4" hidden>Download MP4</a>
+            <a class="btn download-thumb" hidden>Thumbnail</a>
+            <a class="btn download-sprite" hidden>Spritesheet</a>
+            <button class="btn extend-btn" hidden>Extend</button>
+            <button class="btn edit-btn" hidden>Edit</button>
+            <button class="btn danger delete-btn">Delete</button>
+          </div>
+          <form class="follow-up" hidden>
+            <input type="hidden" name="kind" />
+            <textarea name="prompt" rows="2" placeholder="Continuation or edit prompt…" required></textarea>
+            <div class="follow-row">
+              <select name="seconds" class="seconds-select" hidden>
+                <option>4</option><option selected>8</option><option>12</option><option>16</option><option>20</option>
+              </select>
+              <button type="submit">Submit</button>
+              <button type="button" class="cancel">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </article>
+    </template>
+
+    <script src="/public/app.js"></script>
+  </body>
+</html>
